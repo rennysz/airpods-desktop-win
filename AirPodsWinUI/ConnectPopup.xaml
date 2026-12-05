@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="AirPodsDesktop.ConnectPopup"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid x:Name="Root" Padding="0" Background="#2B2B2B">
+        <Border x:Name="Card" CornerRadius="0" BorderThickness="0"
+                Background="#2B2B2B"
+                Padding="16,12,16,14">
+            <StackPanel Spacing="10">
+                <Grid>
+                    <StackPanel Spacing="2">
+                        <TextBlock x:Name="TitleText" Text="AirPods" FontSize="14" FontWeight="SemiBold" />
+                        <TextBlock x:Name="SubText" Text="已连接" FontSize="11" Opacity="0.6" />
+                    </StackPanel>
+                    <Ellipse Width="7" Height="7" Fill="#2ECC71" HorizontalAlignment="Right"
+                             VerticalAlignment="Top" Margin="0,4,2,0" />
+                </Grid>
+                <Grid x:Name="BatteryRow" ColumnSpacing="8">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <TextBlock x:Name="BatLeft" Grid.Column="0" Text="左 —" FontSize="12" Opacity="0.85" />
+                    <TextBlock x:Name="BatRight" Grid.Column="1" Text="右 —" FontSize="12" Opacity="0.85"
+                               HorizontalAlignment="Center" />
+                    <TextBlock x:Name="BatCase" Grid.Column="2" Text="盒 —" FontSize="12" Opacity="0.85"
+                               HorizontalAlignment="Right" />
+                </Grid>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
+
